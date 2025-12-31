@@ -31,7 +31,7 @@
     "repl.history": "^0.1.4",
     "rlp": "^2.2.3",
     "tslib": "^1",
-    "web3": "1.2.1",
+    "web3": "4.16.0",
     "web3-eth-accounts": "1.2.1",
     "web3-providers-http": "1.2.1"
   },
